@@ -8,7 +8,7 @@
 [![Career Skills](https://img.shields.io/badge/ChengziCV-Career%20Skills-F47B20?style=flat-square&logo=github&logoColor=white)](https://github.com/chengzicv/chengzicv-career-skills)
 [![License](https://img.shields.io/github/license/chengzicv/chengzicv-career-skills?style=flat-square&label=License)](https://github.com/chengzicv/chengzicv-career-skills/blob/main/LICENSE)
 
-[免费优化简历 →](https://chengzicv.com) · [查看开源 Skills →](https://github.com/chengzicv/chengzicv-career-skills)
+[免费优化简历网站（没有广告，没有水印）→](https://chengzicv.com) · [我们调整过 20 余次、改过 500+ 份简历、累计拿下 100+ Offer 的底层简历修改方法论 →](https://github.com/chengzicv/chengzicv-career-skills)
 
 </div>
 
