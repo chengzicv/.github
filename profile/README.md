@@ -1,88 +1,191 @@
 <div align="center">
 
-# 橙子简历
-
-### 不只改简历，陪你把找工作这件事做对。
+<a href="https://chengzicv.com">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/chengzicv/chengzicv-career-skills/main/assets/chengzicv-logo-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/chengzicv/chengzicv-career-skills/main/assets/chengzicv-logo-light.webp">
+    <img src="https://raw.githubusercontent.com/chengzicv/chengzicv-career-skills/main/assets/chengzicv-logo-light.webp" alt="橙子简历" width="280">
+  </picture>
+</a>
 
 [![访问官网](https://img.shields.io/badge/%E5%AE%98%E7%BD%91-chengzicv.com-F47B20?style=flat-square&logo=googlechrome&logoColor=white)](https://chengzicv.com)
 [![Career Skills](https://img.shields.io/badge/ChengziCV-Career%20Skills-F47B20?style=flat-square&logo=github&logoColor=white)](https://github.com/chengzicv/chengzicv-career-skills)
 [![License](https://img.shields.io/github/license/chengzicv/chengzicv-career-skills?style=flat-square&label=License)](https://github.com/chengzicv/chengzicv-career-skills/blob/main/LICENSE)
 
-[免费优化简历（无广告、无水印）→](https://chengzicv.com) · [查看开源修改方法论 →](https://github.com/chengzicv/chengzicv-career-skills)
+[免费优化简历（无广告、无水印）→](https://chengzicv.com)
 
 <sub>20+ 次迭代 · 500+ 份简历修改 · 100+ Offer</sub>
 
 </div>
 
-## 很多求职工具拿到简历就开始润色
+# ChengziCV Career Skills
 
-句子是好看了，但里面哪些是你真做过的、数字怎么算的、面试官继续追问时怎么解释，往往没人管。
+> 求职，是有标准答案的。这是一份从 500+ 份真实简历的修改里总结出来的方法论，用的是猎头、HR 的实战筛选标准，覆盖从校招到年薪百万级的岗位。HR 为什么把你 pass 掉、投了几十家为什么没人回、面试为什么老卡在同一处——从方向判断到面试复盘，全链路实操都能直接抄。
 
-橙子简历先看真实做过什么，再看目标岗位会关心什么。简历能先改就先改，缺信息时一次只问一件事；面试先让你自己答，答完再追问、讲解和复测；复盘时尽量回到你的原话，不凭感觉下结论。
+## 第一次用，整个流程就六步
 
-不知道可以说不知道，记不清可以跳过。没有把参考案例里的数字塞进你的简历，也不会因为某项能力没问到，就直接说你不行。
+1. 先让你知道：什么样的简历（项目经历水平）能过普通公司和中大厂的筛选。
+2. 把你的材料传上来——已有的简历、PPT、作品素材都行。AI 先出一版能投的简历，附一份 ATS 核对报告：关键词命中了什么、缺什么、该补什么。
+3. 再拿目标岗位的参考案例对照着补经历，补完出第 2 版，配一份面试防穿帮小抄。
+4. 把 Boss 直聘的打招呼话术和在线简历写顺，然后开始投递。
+5. 拿到面试邀请就把岗位 JD 发上来：先补这家公司、这个岗位、这个行业的基础认知，需要的话顺手准备一个最小作品集，再开始模拟面试；面完把录音或逐字稿给它，逐题复盘。
+6. 这条路上任何迷茫、执行不下去、心态出问题，随时可以做职业规划，不用等走到哪一步。
 
-## 它是怎么做的？
+零散时间随时来，发一句「继续」，接着上次的进度走。
 
-```mermaid
-graph LR
-    classDef input fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#000;
-    classDef process fill:#fff9c4,stroke:#f9a825,stroke-width:2px,color:#000;
-    classDef output fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000;
+## Skills 里具体有什么东西？
 
-    Material["拿出背景、材料、JD 或面试记录"]:::input --> Fact["①：分清做过什么、哪里没说清"]:::process
-    Fact --> Target["②：找到最值得改或追问的地方"]:::process
-    Target --> Action["③：一次只处理一件事"]:::process
-    Action --> Result["④：改写、讲解或复盘"]:::output
-    Result --> Retest["⑤：换个问法再试一次"]:::output
-    Retest -.->|"有了新信息"| Fact
+每个都能单独用，也可以串起来用。
+
+- `/chengzicv`　不知道该用哪个？把材料和目标发过来，AI 判断下一步该做什么，然后直接带你做。
+- `/chengzicv-profile`　还没开始写简历：先把教育、实习、项目和零散材料整理成一份求职档案，后面改简历直接用。
+- `/chengzicv-career`　不知道适合什么工作：把困惑拆成能验证的方向，以及今天就能做的那一步。
+- `/chengzicv-resume`　给简历和目标 JD，先出一版贴近筛选标准的稿子，再追问你的经历，最后产出你自己的岗位版终稿。
+- `/chengzicv-job-greeting`　写 Boss 直聘的开场、回复和跟进话术。已读不回怎么办，也一起告诉你。
+- `/chengzicv-interview-prep`　面试前把公司、业务和行业补齐，产出两份稿子：一份给面试官看，一份你自己私底下复习。
+- `/chengzicv-interview-script`　把简历变成能开口讲的话：自我介绍、项目分段回答、反问和收尾。
+- `/chengzicv-interview-mock`　模拟 HR 面和基础业务面，找出你最容易被追问、卡住或者淘汰的地方。
+- `/chengzicv-interview-practice`　围绕项目和岗位能力连续深挖，适合竞争激烈的中大厂岗位和技术岗。
+- `/chengzicv-interview-review`　面试时记得录音。把录音转成文字，逐题复盘面试官每次追问的意图，并指出你哪句话答得不好、该怎么改。
+- `/chengzicv-case-factory`　想先看标准：某类岗位能进大厂的简历长什么样、项目经历要做到什么深度。案例简历和你自己的简历用同一套写法。学历是硬门槛被卡住的那种，内容优化救不了。
+- `/chengzicv-update`　检查有没有新版本，有就更新并同步。
+- `/chengzicv-mcp`　安装或检查橙子简历 MCP，在当前 AI 客户端连接官网账号。
+
+## 怎么安装
+
+在豆包、WorkBuddy、DeepSeek Harness 这类客户端里，直接让 AI 帮你装。把下面这段整块复制发过去：
+
+```text
+帮我把这个仓库里的 13 个 Skills 全局安装到当前客户端：
+https://github.com/chengzicv/chengzicv-career-skills
+
+如果 GitHub 打不开，就从下面这个国内地址装，装的是同一套东西：
+https://skillhub.cn/skills/user_1f99808e/chengzicv-career-skills
+
+能用命令行就直接执行：
+npx -y skills add chengzicv/chengzicv-career-skills -g --all
+
+装好后调用 chengzicv-mcp，为当前客户端配置橙子简历官网 MCP，并检查连接和账号授权。
+最后检查 13 个 Skill 是否都能调用，并把调用名称告诉我。如果你不能替我执行，就给我一条适合当前客户端、可以直接复制运行的命令。
 ```
 
-不是套一遍固定话术就结束。哪里没说清，就继续问哪里；学过的内容，再换个问法看看是不是真的会了。
+装完新开一个对话即可使用。只需连接官网简历账号时，也可单独安装 [chengzicv-mcp](https://github.com/chengzicv/chengzicv-career-skills/blob/main/chengzicv-mcp/SKILL.md)。
 
-## 这套 Skills 能帮你完成什么？
+## 安装后怎么开始？
 
-总入口负责判断先做什么，六个执行入口各做一件事：
+```text
+用 /chengzicv 判断我现在最该先解决哪一个求职问题，并直接带我开始。
 
-| 你的任务 | 使用的 Skill | 你会得到 |
-| --- | --- | --- |
-| 不知道该从哪一步开始，或希望按完整链路推进 | [`$chengzicv`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv) | 根据材料和期限选择当前入口，并直接开始 |
-| 没有简历、材料零散，想先把背景和经历建档 | [`$chengzicv-profile`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv-profile) | 可持续补充的档案快照、材料索引、待确认项和下一步 |
-| 处理职业方向、岗位取舍、转行与现实入口 | [`$chengzicv-career`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv-career) | 当前决定、少量方向假设和第一轮现实验证 |
-| 整理或改写简历与配套材料 | [`$chengzicv-resume`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv-resume) | 一版能投的简历；经历证据不够时，再一题题补齐 |
-| 针对项目、岗位知识或业务 Case 连续深挖 | [`$chengzicv-interview-practice`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv-interview-practice) | 连续追问；问清后再反馈、讲解和复测 |
-| 完成一场五题左右的企业初筛模拟 | [`$chengzicv-interview-mock`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv-interview-mock) | 一场短模拟、企业视角复盘和针对性复练 |
-| 复盘已经发生的真实面试 | [`$chengzicv-interview-review`](https://github.com/chengzicv/chengzicv-career-skills/tree/main/chengzicv-interview-review) | 逐题还原、表现诊断和下一次可以怎么答 |
+用 /chengzicv-resume 看这份简历和 JD，先给我一版能投的。
 
-## 我现在该选哪个入口？
-
-```mermaid
-graph LR
-    classDef material fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#000;
-    classDef decision fill:#fff,stroke:#757575,stroke-width:2px,color:#000;
-    classDef skill fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000;
-
-    Start["你手里有什么？"]:::material -->|"什么都没有 / 零散背景材料"| Profile["零材料求职建档"]:::skill
-    Start -->|"简历 / JD / 项目材料"| Goal{"现在最想解决什么？"}:::decision
-    Goal -->|"先把材料改到能投"| Resume["简历优化"]:::skill
-    Goal -->|"围绕项目或岗位能力深挖"| Practice["专项面试"]:::skill
-    Goal -->|"模拟 HR / 综合初筛"| Mock["初筛模拟"]:::skill
-    Start -->|"面试录音 / 逐字稿"| Review["真实面试复盘"]:::skill
-    Profile -->|"方向未定"| Career["职业规划"]:::skill
-    Profile -->|"目标明确"| Resume
+用 /chengzicv-interview-practice 根据我的简历开始专项面试，先考后教，一次只问一个问题。
 ```
 
-推荐主线是“零材料建档（可选）→ 职业方向（方向不清时）→ 简历与作品集 → 初筛或专项训练 → 真实面试复盘 → 按反馈回补”。不用按固定顺序走，眼下需要什么就从哪个入口开始。
+## 用什么客户端和模型
 
-## 不替你编经历
+客户端推荐这四个：[WorkBuddy](https://copilot.tencent.com/work/)、[DeepSeek Harness 桌面版](https://www.deepseek.com/harness/)、[豆包桌面版](https://www.doubao.com/download/desktop)、[Qwen 桌面版](https://qwen.ai/download)。
 
-经历、数字、结果和个人贡献，只能来自你提供的材料或现场回答。简历里的待确认信息和教学案例，不会被当成真实经历；面试诊断尽量回到你的原话，不凭表达印象下结论。
+模型效果从高到低大致是 Claude、Kimi、DeepSeek、ChatGPT，再往后是其他。按均价测下来，性价比最好的是 DeepSeek。
 
-## 从这里开始
+不管用哪个，都建议把深度思考打开。客户端如果读不全 Skill 文件夹，实际效果会打折扣；用完记得核对它写的东西，尤其是经历、数字和个人贡献。
 
-- [免费优化我的简历](https://chengzicv.com)
-- [浏览 ChengziCV Career Skills](https://github.com/chengzicv/chengzicv-career-skills)
+## 你的材料会放在哪
 
----
+第一次要保存东西时，会在桌面建一个 `chengzicv-workspace` 文件夹；桌面写不了，就放在 chengzicv Skill 文件夹里的 `chengzicv-workspace`。
 
-橙子简历 · [chengzicv.com](https://chengzicv.com)
+你丢进来的每一份材料，都会被复制一份存进去，原件不动。里面分四块：
+
+- `profiles/`：你的求职档案，记当前进度、已经确认过的事实、还缺什么、下一步做什么
+- `uploads/`：你上传材料的副本，保留原文件名
+- `output/`：所有产物，各版简历、面试小抄、调研稿、面经都在这里
+- `archive/`：大改之前的快照，想退回去有据可查
+
+想换个地方，随时说一声「帮我把求职文件放到桌面」，它会搬过去并记住位置；也可以直接指定别的文件夹。
+
+这些 Skill 里不含任何真实候选人数据，你的材料也不会被写进源码、示例或公开仓库。求职材料通常带着姓名、电话和邮箱，用之前先确认所用平台的数据政策，别把没脱敏的材料交给不受信任的服务，也别把真实面试记录贴到公开的 issue 里。改出来的东西仍然是 AI 产出，发出去之前请你自己核对一遍。
+
+## 更新日志
+
+**第 20 版**（2026-11-30）
+
+新增 `chengzicv-mcp`。可以单独安装，用它连接官网账号、检查简历授权。
+
+**第 19 版**（2026-11-12）
+
+- 套件会自己看有没有新版本。每次用总入口或任何一个子技能，都会顺手检查一次，有更新就在回复末尾提醒你，回一个 1 就直接升级。
+- 检查每天最多联网一次，结果存在本地；没网、版本一样或者脚本出错时完全不出现，不会拦着你做事。
+
+**第 18 版**（2026-11-12）
+
+- 投递话术按收件人换说法。材料够硬就摆证据，对方是同行就少讲背景多讲具体怎么做事，靠资历起步的就先给背书和对方能拿到什么。一条消息只用一种，不混着来。
+- 投多个岗位不用整段重写。先把经历拆成一条条事实模块，每个岗位挑对应的几条、按它的侧重重新排序，要改的地方从整篇缩到几行。
+- 结尾的回复入口放宽了。有作品集或在线简历的，可以直接给材料钩子再留联系方式；电话在对方愿意聊之后再提，初次冷启动不写成问句。
+- 背书类信息要能查到出处。投资、名次、头衔、知名公司这些必须能在简历、作品或截图里找到依据，名次写清第几、共几个。
+- 生成后多一道自查提示：书面语里混口语、数字写法前后不一、中英文之间缺空格、自评词太多、句子过长，都会指出来。
+
+**第 17 版**（2026-11-02）
+
+- 交付物从文字稿改成网页报告。简历体检、模拟面试、面试复盘、面经拆解、面试前调研、台词本、方向决策卡、投递话术，现在都是一份能在浏览器打开、打印、直接转发给别人的页面，不再是一段要自己排版的文字。
+- 简历出 A4 打印版：浏览器里「打印 → 另存为 PDF」就是可投递的文件。Markdown 源稿照样保留一份，方便你继续改。
+- 手机和 iPad 也适配：窄屏下表格自动变成一条条卡片，不用左右拖动。
+- 投递话术每段独立成块，整段选中就能复制，不会带上多余符号。
+- 所有报告用同一套版式：同一位置放结论，同一套标签表达「达标 / 待补 / 需说明」，跨报告对照时不用重新找信息在哪。
+
+**第 16 版**（2026-10-18）
+
+- 虚拟简历不再单独维护一套写法。`/chengzicv-case-factory` 产出的案例简历，改成和 `/chengzicv-resume` 同一套结构：个人优势、背景行、单层动作、结果句，篇幅和标点也一致。
+- 这样你拿案例对照自己的简历时，看到的是同一种版式，不会出现案例一套、自己的稿子另一套的错位。
+
+**第 14 版**（2026-10-14）
+
+- 简历的「个人优势」改成按事实分层：职业背景、能力、产出、荣誉各一层，有明确 JD 时再加一段「当前缺口」。篇幅 150～400 字，材料支持几层就写几层。
+- 材料里没写的年限、公司名、奖项年份和金额，一律列出来问你，正文留白，不替你编。
+- 修掉一处显示问题：规则说明里的数字区间（比如 `3~5`）被 Markdown 当成删除线，划掉了整段文字。
+- 装完不再要求重启客户端，改成新开一个对话。
+
+**第 13 版**（2026-10-13）
+
+- 简历头部固定出现「个人优势」模块，按猎头推荐报告的写法组织，并主动写明还没会的部分。
+- 交付前先检查产物是不是按最新规则生成的，不是就重做并说明。
+
+**第 12 版**（2026-10-12）
+
+- 简历正文改用口语化直述体：像一个人把事情说清楚，而不是堆标签。
+
+**第 11 版**（2026-10-12）
+
+- 一次大重构：规则收敛成九个模块，拆出求真版和冲高版双轨，加入 JD 对照与 ATS 核对、证据边界、经历句子和版面规则。
+
+**第 7 版**（2026-09-24）
+
+- 开始积累示例库，把写法和反例放进 examples 目录。
+
+**第 6 版**（2026-09-24）
+
+- 加信号写法：一个动作要能读出对象、做法和可核对的结果。
+
+**第 5 版**（2026-09-24）
+
+- 加技术证据写法，技术岗的经历不再只写"参与了什么"。
+
+**第 4 版**（2026-09-24）
+
+- 加项目写法规则，项目经历开始有固定骨架。
+
+**第 3 版**（2026-09-16）
+
+- 加入输出版本分级，按普通公司和中大厂给不同强度的稿子。
+
+**第 2 版**（2026-09-16）
+
+- 加深度校准：判断一段经历该写到多深，避免把小事写大、把大事写平。
+
+**第 1 版**（2026-08-10）
+
+- 最初的简历润色版本，一整套基础规则：事实台账、JD 分析、案例库、交付审查和作品集规则。
+
+详细变更见 [CHANGELOG.md](https://github.com/chengzicv/chengzicv-career-skills/blob/main/CHANGELOG.md)。
+
+## 许可证
+
+本项目采用 [MIT License](https://github.com/chengzicv/chengzicv-career-skills/blob/main/LICENSE)。
